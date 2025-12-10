@@ -41,7 +41,7 @@ export const Container = ({ headerContentDot = false, headerTitleDot = false, co
                     </div>
                     {splitHeader && <div className="flex-1 border-t md:border-t-0 flex flex-col gap-1  p-4 border-r-0  md:border-r-1 relative">
                             {headerContent}
-                        {/* {headerContentDot && <DottedGlowBackground
+                        {headerContentDot && <DottedGlowBackground
                             className="pointer-events-none mask-radial-to-90% mask-radial-at-center"
                             opacity={1}
                             gap={10}
@@ -51,10 +51,10 @@ export const Container = ({ headerContentDot = false, headerTitleDot = false, co
                             colorDarkVar="--color-neutral-500"
                             glowColorDarkVar="--color-sky-800"
                             backgroundOpacity={0}
-                            speedMin={0.3}
-                            speedMax={1.6}
-                            speedScale={1}
-                        />} */}
+                            speedMin={0}
+                            speedMax={0}
+                            speedScale={0}
+                        />}
 
                     </div>}
                 </div>
@@ -62,7 +62,7 @@ export const Container = ({ headerContentDot = false, headerTitleDot = false, co
             <div className="w-full h-full border-b-1 px-9 lg:px-32">
                 <div className="relative flex p-4 w-full max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 border-x-1">
                     {children}
-                    {/* {contentDot && <DottedGlowBackground
+                    {contentDot && <DottedGlowBackground
                         className="pointer-events-none mask-radial-to-90% mask-radial-at-center"
                         opacity={isDark ? 0.7 : 0.25}
                         gap={10}
@@ -72,10 +72,10 @@ export const Container = ({ headerContentDot = false, headerTitleDot = false, co
                         colorDarkVar="--color-neutral-500"
                         glowColorDarkVar="--color-sky-800"
                         backgroundOpacity={0}
-                        speedMin={0.3}
-                        speedMax={1.6}
-                        speedScale={1}
-                    />} */}
+                        speedMin={0}
+                        speedMax={0}
+                        speedScale={0}
+                    />}
                 </div>
             </div>
             <Seperator isDotSeperator={isDotSeperator} />
@@ -88,7 +88,7 @@ const Seperator = ({ isDotSeperator = false }: { isDotSeperator: boolean }) => {
     return (
         <div className="w-full h-[6rem]  border-y-1 px-9 lg:px-32">
             <div className="relative flex p-4 h-full w-full max-w-7xl mx-auto grid grid-cols-2 gap-8 border-x-1">
-                {/* {isDotSeperator && <DottedGlowBackground
+                {isDotSeperator && <DottedGlowBackground
                     className="pointer-events-none mask-radial-to-90% mask-radial-at-center"
                     opacity={1}
                     gap={10}
@@ -98,10 +98,10 @@ const Seperator = ({ isDotSeperator = false }: { isDotSeperator: boolean }) => {
                     colorDarkVar="--color-neutral-500"
                     glowColorDarkVar="--color-sky-800"
                     backgroundOpacity={0}
-                    speedMin={0.3}
-                    speedMax={1.6}
-                    speedScale={1}
-                />} */}
+                    speedMin={0}
+                    speedMax={0}
+                    speedScale={0}
+                />}
             </div>
         </div>
     )

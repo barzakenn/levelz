@@ -9,11 +9,6 @@ const slugs = [
     "react",
     "nextdotjs",
     "vuedotjs",
-    "solid",
-    "tailwindcss",
-    "bootstrap",
-    "materialdesign",
-    "shadcnui",
 
     // Mobile & Cross-Platform
     "expo",
@@ -24,9 +19,7 @@ const slugs = [
     // JavaScript Ecosystem
     "nestjs",
     "nodedotjs",
-    "bun",
     "vite",
-    "webpack",
 
     // Backend / Databases
     "express",
@@ -39,38 +32,25 @@ const slugs = [
     "mysql",
     "redis",
     "supabase",
-    "planetscale",
 
     // Cloud Platforms
     "vercel",
     "googlecloud",
     "cloudflare",
-    "digitalocean",
 
-    // AI & LLMs
-    "openrouter",
-    "anthropic",
-    "huggingface",
-    "langchain",
+
 
 
     // DevOps / CI/CD
     "docker",
     "kubernetes",
-    "terraform",
-    "ansible",
-    "githubactions",
-    "circleci",
     "gitlab",
-    "jenkins",
 
     // Automation (Make, Zapier)
     "zapier",
     "make",
 
     // Tools / Editors
-    "intellijidea",
-    "androidstudio",
     "postman",
     "figma",
     "notion",
@@ -79,18 +59,8 @@ const slugs = [
     "git",
     "github",
     "gitlab",
-    "bitbucket",
 
-    // Testing
-    "jest",
-    "cypress",
-    "testinglibrary",
 
-    // Analytics / Monitoring
-    "sentry",
-    "newrelic",
-    "datadog",
-    "grafana",
 
     // Payments / Infra
     "stripe",
@@ -154,9 +124,9 @@ export function IconCloudDemo() {
                         colorDarkVar="--color-neutral-500"
                         glowColorDarkVar="--color-sky-800"
                         backgroundOpacity={0}
-                        speedMin={0.3}
-                        speedMax={1.6}
-                        speedScale={1}
+                        speedMin={0.1}
+                        speedMax={0.4}
+                        speedScale={0.5}
                     />
                 </div>
             </>

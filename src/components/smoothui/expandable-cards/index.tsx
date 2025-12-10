@@ -197,13 +197,13 @@ export default function ExpandableCards({
                 </motion.div>
               )}
             </AnimatePresence>
-            <BorderBeam
+            {/* <BorderBeam
               duration={6}
               delay={3}
               size={400}
               borderWidth={2}
               className="from-transparent via-emerald-300 to-transparent"
-            />
+            /> */}
           </motion.div>
         ))}
       </div>
